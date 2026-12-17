@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191715">
+  <meta name="description" content="Undangan pernikahan Nadia dan Raka, Sabtu, 24 Juli 2027, di Jakarta Selatan.">
+  <title>Nadia &amp; Raka — Rol Film 35mm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="invitation.js" defer></script>
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-aperture" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/>
+      <path d="M14.3 8 20 17.8M9.7 8h11.3M7.4 12 13 2.2M9.7 16 4 6.2M14.3 16H3M16.6 12 11 21.8"/>
+    </symbol>
+    <symbol id="i-divider" viewBox="0 0 200 24">
+      <line x1="2" y1="12" x2="74" y2="12"/>
+      <rect x="82" y="6" width="36" height="12" rx="1.5"/>
+      <circle cx="96" cy="12" r="3.2"/>
+      <circle cx="104" cy="12" r="3.2"/>
+      <line x1="126" y1="12" x2="198" y2="12"/>
+    </symbol>
+    <symbol id="i-rings" viewBox="0 0 32 32"><circle cx="12" cy="18.5" r="7.5"/><circle cx="20" cy="18.5" r="7.5"/><path d="m12 11-2.5-3.5L12 4l2.5 3.5Z"/></symbol>
+    <symbol id="i-champagne" viewBox="0 0 32 32"><path d="M10 5h12l-1.5 9.5a4.5 4.5 0 0 1-9 0L10 5Z"/><path d="M16 19v9M11.5 28h9M10.8 10.5h10.4"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><path d="M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7S10.5 3 8 3.5 7 7 12 7Zm0 0s1.5-4 4-3.5S17 7 12 7Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M9 6.5v11l8.5-5.5Z"/></symbol>
+    <symbol id="i-flourish" viewBox="0 0 240 28">
+      <path d="M4 14h78M158 14h78"/>
+      <path d="M82 14c10 0 14-8 24-8 7 0 10 4 14 8 4-4 7-8 14-8 10 0 14 8 24 8"/>
+      <path d="M82 14c10 0 14 8 24 8 7 0 10-4 14-8 4 4 7 8 14 8 10 0 14-8 24-8"/>
+      <circle cx="120" cy="14" r="2.2"/>
+      <circle cx="60" cy="14" r="1.1"/>
+      <circle cx="180" cy="14" r="1.1"/>
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="1.5"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  </svg>
+
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="dust-layer" id="dust-layer" aria-hidden="true"></div>
+
+  <section class="cover" id="cover" aria-labelledby="cover-title">
+    <div class="cover-stage">
+      <p class="eyebrow cover-kicker intro" style="--i:0">Undangan Pernikahan</p>
+
+      <div class="cover-visual intro" style="--i:1">
+        <div class="cover-arch-halo" aria-hidden="true"></div>
+        <div class="cover-arch">
+          <img src="assets/cover-editorial.jpg" alt="Potret pernikahan Nadia dan Raka" width="1536" height="1024">
+          <span class="light-leak" aria-hidden="true"></span>
+          <span class="date-stamp">'27 07 24</span>
+        </div>
+        <h1 id="cover-title" class="intro" style="--i:2">
+          <span data-couple-name="a">Nadia</span>
+          <span class="cover-amp">&amp;</span>
+          <span data-couple-name="b">Raka</span>
+        </h1>
+      </div>
+
+      <p class="cover-date intro" style="--i:3">
+        <time datetime="2027-07-24">24 Juli 2027</time>
+        <span aria-hidden="true">·</span>
+        Jakarta
+      </p>
+
+      <div class="recipient intro" style="--i:4">
+        <span class="eyebrow">Kepada Yth.</span>
+        <strong id="guest-name">Bapak / Ibu / Saudara/i</strong>
+      </div>
+
+      <div class="intro open-wrap" style="--i:5">
+        <a class="button button-film" id="open-invitation" href="#undangan">Buka Undangan</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="veil" id="veil" aria-hidden="true" hidden>
+    <div class="veil-room"></div>
+    <div class="veil-rails">
+      <div class="veil-rail veil-rail-l">
+        <div class="rail-holes"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <span class="rail-code">PORTRA 400 · ▸ 01A</span>
+      </div>
+      <div class="veil-rail veil-rail-r">
+        <div class="rail-holes"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <span class="rail-code">35MM · '27 07 24</span>
+      </div>
+    </div>
+    <div class="veil-gate">
+      <div class="veil-reel">
+        <div class="veil-frame-cover">
+          <img src="assets/cover-editorial.jpg" alt="" width="1536" height="1024">
+        </div>
+        <div class="veil-frameline"></div>
+        <div class="veil-frame-hero">
+          <div class="veil-weave">
+            <img class="veil-hero-sharp" src="assets/hero-portra.jpg" alt="" width="1536" height="1024">
+            <img class="veil-hero-soft" src="assets/hero-portra.jpg" alt="" width="1536" height="1024">
+          </div>
+          <span class="hero-scrim"></span>
+        </div>
+      </div>
+      <div class="veil-frameline-slip"></div>
+      <svg class="veil-hair" viewBox="0 0 200 200" fill="none">
+        <path d="M138 34c-9 11-18 18-13 31 5 11 16 14 11 26" stroke="rgba(24,20,16,.52)" stroke-width=".85" stroke-linecap="round"/>
+        <circle cx="54" cy="128" r="1.1" fill="rgba(24,20,16,.48)"/>
+        <circle cx="162" cy="144" r=".8" fill="rgba(251,248,242,.55)"/>
+        <circle cx="88" cy="46" r=".7" fill="rgba(24,20,16,.42)"/>
+      </svg>
+      <div class="veil-flicker"></div>
+    </div>
+    <div class="veil-leak veil-leak-l"></div>
+    <div class="veil-leak veil-leak-r"></div>
+  </div>
+
+  <main id="undangan" tabindex="-1">
+    <section class="hero" id="beranda" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img class="hero-bg" src="assets/hero-portra.jpg" alt="" width="1536" height="1024">
+        <span class="hero-scrim"></span>
+      </div>
+
+      <div class="hero-viewfinder" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+      <div class="hero-strip-edge hero-strip-top" aria-hidden="true">
+        <div class="sprockets"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-top-meta">
+          <span class="film-code">PORTRA 400 · 01A</span>
+          <span class="film-code">JAKARTA SELATAN</span>
+        </div>
+
+        <div class="hero-center">
+          <p class="eyebrow hero-kicker">Undangan Pernikahan</p>
+          <h2 class="hero-monogram" id="hero-title">
+            <span class="visually-hidden" id="hero-couple-name">Nadia dan Raka</span>
+            <span class="mono" aria-hidden="true">
+              <span class="mono-letter" data-couple-initial="a" style="--i:0">N</span>
+              <span class="mono-amp" style="--i:1">&amp;</span>
+              <span class="mono-letter" data-couple-initial="b" style="--i:2">R</span>
+            </span>
+          </h2>
+          <p class="hero-names" aria-hidden="true">
+            <span data-couple-name="a">Nadia</span> <em>&amp;</em> <span data-couple-name="b">Raka</span>
+          </p>
+          <p class="hero-subtitle">Dua hati dalam satu bingkai cerita.</p>
+          <p class="hero-date">
+            <time datetime="2027-07-24">Sabtu, 24 Juli 2027</time>
+            <span aria-hidden="true">·</span>
+            Glass House, Kemang
+          </p>
+          <div class="hero-links">
+            <a href="#acara">Rangkaian Acara</a>
+            <span aria-hidden="true">·</span>
+            <a href="#galeri">Galeri</a>
+            <span aria-hidden="true">·</span>
+            <a href="#rsvp">RSVP</a>
+          </div>
+        </div>
+
+        <div class="hero-bottom-meta">
+          <a class="hero-scroll" href="#mempelai">
+            <span>Gulir ke bawah</span>
+            <i aria-hidden="true"></i>
+          </a>
+          <span class="date-stamp-inline">'27 07 24</span>
+        </div>
+      </div>
+
+      <div class="hero-strip-edge hero-strip-bottom" aria-hidden="true">
+        <div class="sprockets"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section class="welcome section-pad" id="mempelai" aria-labelledby="welcome-title">
+      <div class="container centered">
+        <p class="salam" data-reveal="blur">Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+        <svg class="divider icon" data-reveal="fade" aria-hidden="true"><use href="#i-divider"/></svg>
+        <p class="eyebrow section-kicker" data-reveal="up">Mempelai</p>
+        <h2 id="welcome-title" data-reveal="up" style="--d:90ms">Dua Hati, <em>Satu Bingkai.</em></h2>
+        <p class="lead" data-reveal="up" style="--d:170ms">Dengan memohon rahmat dan rida Allah SWT, kami mengundang Bapak, Ibu, dan sahabat terkasih untuk hadir serta memberikan doa restu pada hari pernikahan kami.</p>
+
+        <div class="couple">
+          <article class="person" data-reveal="left" style="--d:140ms">
+            <figure class="photo-print">
+              <div class="print-edge">
+                <span class="film-code">35A</span>
+                <span class="film-code">PORTRA 400</span>
+              </div>
+              <div class="person-frame">
+                <img src="assets/bride-zine.jpg" alt="Potret mempelai perempuan Nadia Kirana Putri" width="960" height="1200" loading="lazy">
+              </div>
+            </figure>
+            <p class="eyebrow">Mempelai Perempuan</p>
+            <h3 data-couple-full-name="a">Nadia Kirana Putri</h3>
+            <p class="parents">Putri pertama dari<br><b>Bapak Hendra Kusuma</b> &amp; <b>Ibu Dini Kartika</b></p>
+          </article>
+
+          <span class="couple-amp" data-reveal="zoom" style="--d:240ms" aria-hidden="true">
+            <svg class="amp-rings" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="49" stroke-dasharray="1.5 4.5"/><circle class="amp-dot" cx="60" cy="4" r="2.2"/><circle class="amp-dot" cx="60" cy="116" r="2.2"/></svg>
+            <span class="amp-glyph">&amp;</span>
+          </span>
+
+          <article class="person" data-reveal="right" style="--d:200ms">
+            <figure class="photo-print">
+              <div class="print-edge">
+                <span class="film-code">36A</span>
+                <span class="film-code">PORTRA 400</span>
+              </div>
+              <div class="person-frame">
+                <img src="assets/groom-zine.jpg" alt="Potret mempelai laki-laki Raka Pratama Wijaya" width="960" height="1200" loading="lazy">
+              </div>
+            </figure>
+            <p class="eyebrow">Mempelai Laki-laki</p>
+            <h3 data-couple-full-name="b">Raka Pratama Wijaya</h3>
+            <p class="parents">Putra kedua dari<br><b>Bapak Bambang Wijaya</b> &amp; <b>Ibu Sari Wulandari</b></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="verse" aria-label="Ayat tentang pernikahan">
+      <div class="verse-glow" aria-hidden="true"></div>
+      <div class="verse-sprockets" aria-hidden="true">
+        <div class="sprockets"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <figure class="verse-content container centered" data-reveal="blur">
+        <svg class="verse-icon icon" aria-hidden="true"><use href="#i-rings"/></svg>
+        <svg class="verse-flourish icon" aria-hidden="true"><use href="#i-flourish"/></svg>
+        <blockquote>
+          <p>“Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”</p>
+        </blockquote>
+        <svg class="verse-flourish verse-flourish-end icon" aria-hidden="true"><use href="#i-flourish"/></svg>
+        <figcaption class="eyebrow">QS. Ar-Rum : 21</figcaption>
+      </figure>
+      <div class="verse-sprockets" aria-hidden="true">
+        <div class="sprockets"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section class="story section-pad" id="kisah" aria-labelledby="story-title">
+      <div class="container">
+        <header class="centered">
+          <p class="eyebrow section-kicker" data-reveal="up">Kisah Kami</p>
+          <h2 id="story-title" data-reveal="up" style="--d:80ms">Tiga Bingkai <em>Perjalanan</em></h2>
+          <p class="lead" data-reveal="up" style="--d:140ms">Setiap pertemuan selalu meninggalkan cahaya kecil yang suatu hari menjadi jalan pulang.</p>
+        </header>
+
+        <ol class="contact-sheet">
+          <li class="sheet-frame" data-reveal="up" style="--d:100ms">
+            <div class="sheet-bar">
+              <span class="film-code">01A</span>
+              <span class="sheet-year">2021</span>
+            </div>
+            <div class="sheet-photo">
+              <img src="assets/prewedding/prewedding-01.jpg" alt="Awal pertemuan Nadia dan Raka di Jakarta" width="960" height="1200" loading="lazy">
+            </div>
+            <h3>Pertemuan Pertama</h3>
+            <p>Bermula dari sebuah pameran fotografi kecil di selatan Jakarta. Obrolan singkat tentang kamera dan musik sore itu terus berlanjut jauh setelah galeri tutup.</p>
+          </li>
+
+          <li class="sheet-frame is-circled" data-reveal="up" style="--d:200ms">
+            <div class="sheet-bar">
+              <span class="film-code">18A ★</span>
+              <span class="sheet-year">2026</span>
+            </div>
+            <div class="sheet-photo">
+              <img src="assets/prewedding/prewedding-05.jpg" alt="Momen lamaran dan cincin Nadia dan Raka" width="960" height="1200" loading="lazy">
+              <svg class="grease-circle" viewBox="0 0 200 250" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M104 14C52 10 14 52 12 116c-2 66 34 118 92 120 58 2 88-50 86-114C188 58 154 16 98 18c-22 1-40 8-52 18"/></svg>
+            </div>
+            <h3>Ikatan Lamaran<svg class="grease-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.3 5.6 6 .5-4.6 3.9 1.5 5.9L12 16.3l-5.2 3.1 1.5-5.9-4.6-3.9 6-.5z"/></svg></h3>
+            <p>Disaksikan kedua orang tua dan keluarga terdekat, kami menyepakati janji untuk saling menjaga dan melangkah bersama ke babak hidup yang baru.</p>
+          </li>
+
+          <li class="sheet-frame" data-reveal="up" style="--d:300ms">
+            <div class="sheet-bar">
+              <span class="film-code">36A</span>
+              <span class="sheet-year">2027</span>
+            </div>
+            <div class="sheet-photo">
+              <img src="assets/prewedding/prewedding-06.jpg" alt="Menjelang hari pernikahan di Glass House Kemang" width="960" height="1200" loading="lazy">
+            </div>
+            <h3>Hari yang Dinanti</h3>
+            <p>Kami memilih merangkai hari-hari ke depan dalam satu atap, dan berbahagia merayakan awalnya bersama keluarga serta sahabat tercinta.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="events section-pad surface-warm" id="acara" aria-labelledby="events-title">
+      <div class="container">
+        <header class="centered">
+          <p class="eyebrow section-kicker" data-reveal="up">Sabtu, 24 Juli 2027</p>
+          <h2 id="events-title" data-reveal="up" style="--d:80ms">Hari <em>Pernikahan</em></h2>
+          <svg class="divider icon" data-reveal="fade" style="--d:150ms" aria-hidden="true"><use href="#i-divider"/></svg>
+        </header>
+
+        <div class="countdown" id="countdown" aria-label="Hitung mundur menuju akad" hidden>
+          <div data-reveal="up" style="--d:0ms"><b id="days">00</b><span>Hari</span></div>
+          <div data-reveal="up" style="--d:70ms"><b id="hours">00</b><span>Jam</span></div>
+          <div data-reveal="up" style="--d:140ms"><b id="minutes">00</b><span>Menit</span></div>
+          <div data-reveal="up" style="--d:210ms"><b id="seconds">00</b><span>Detik</span></div>
+        </div>
+        <p class="centered countdown-ended" id="countdown-ended" hidden>Hari bahagia telah tiba.</p>
+
+        <div class="event-grid">
+          <div data-reveal="up" style="--d:100ms">
+            <article class="event-card">
+              <svg class="event-icon icon" aria-hidden="true"><use href="#i-rings"/></svg>
+              <p class="eyebrow">Ijab Kabul</p>
+              <h3>Akad Nikah</h3>
+              <p class="event-time"><time id="akad-time" datetime="2027-07-24T09:00:00+07:00">09.00 WIB</time> — selesai</p>
+              <span class="event-rule" aria-hidden="true"></span>
+              <p class="venue"><b>Glass House Kemang</b><br>Jl. Kemang Raya No. 25, Jakarta Selatan</p>
+            </article>
+          </div>
+          <div data-reveal="up" style="--d:200ms">
+            <article class="event-card">
+              <svg class="event-icon icon" aria-hidden="true"><use href="#i-champagne"/></svg>
+              <p class="eyebrow">Ramah Tamah</p>
+              <h3>Resepsi</h3>
+              <p class="event-time"><time datetime="2027-07-24T11:00:00+07:00">11.00</time>–<time datetime="2027-07-24T14:00:00+07:00">14.00 WIB</time></p>
+              <span class="event-rule" aria-hidden="true"></span>
+              <p class="venue"><b>Glass House Kemang</b><br>Jl. Kemang Raya No. 25, Jakarta Selatan</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="dress-code" data-reveal="up">
+          <span class="eyebrow">Nuansa Busana</span>
+          <span class="swatches" aria-label="Palet warna busana">
+            <span class="swatch"><i style="--c:#F6F1E7" title="Gading hangat"></i><small>Gading</small></span>
+            <span class="swatch swatch-linen"><i style="--c:#DDD0BA" title="Pasir"></i><small>Pasir</small></span>
+            <span class="swatch"><i style="--c:#C48C54" title="Amber hangat"></i><small>Amber</small></span>
+            <span class="swatch"><i style="--c:#26211E" title="Espresso"></i><small>Espresso</small></span>
+          </span>
+          <span class="dress-text">Gading hangat, pasir, amber lembut &amp; espresso</span>
+        </div>
+
+        <div class="event-actions" data-reveal="up" style="--d:110ms">
+          <a class="button button-film" href="https://www.google.com/maps/search/?api=1&amp;query=Kemang%2C%20Jakarta%20Selatan" target="_blank" rel="noopener">
+            <svg class="icon btn-svg" aria-hidden="true"><use href="#i-pin"/></svg> Lihat Lokasi <span class="btn-icon" aria-hidden="true">↗</span>
+          </a>
+          <a class="button button-outline" href="pernikahan.ics" download>
+            <svg class="icon btn-svg" aria-hidden="true"><use href="#i-calendar"/></svg> Tambah ke Kalender <span class="btn-icon" aria-hidden="true">+</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section-pad light-table" id="galeri" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="centered">
+          <p class="eyebrow section-kicker" data-reveal="up">Galeri Prewedding · Meja Cahaya</p>
+          <h2 id="gallery-title" data-reveal="up" style="--d:80ms">Kisah dalam <em>Gulungan Film</em></h2>
+          <p class="gallery-hint" data-reveal="fade" style="--d:140ms">Ketuk foto di tengah untuk melihat penuh.</p>
+        </header>
+
+        <!-- Ganti file assets/prewedding/prewedding-01.jpg s.d. -06.jpg dengan foto prewedding Anda (potret 4:5). Perbarui alt dan data-caption. -->
+        <div class="slider" id="prewedding-slider" role="region" aria-roledescription="carousel" aria-label="Galeri foto prewedding" data-reveal="up" style="--d:120ms">
+          <div class="slider-stage">
+            <a class="slide" href="assets/prewedding/prewedding-01.jpg" data-caption="Langkah di Pelataran" data-note="Senopati, Jakarta" aria-roledescription="slide"><img src="assets/prewedding/prewedding-01.jpg" width="960" height="1200" alt="Nadia dan Raka berjalan bergandengan tangan di pelataran modern" loading="lazy"></a>
+            <a class="slide" href="assets/prewedding/prewedding-02.jpg" data-caption="Tawa di Balik Flash" data-note="Kemang, Jakarta" aria-roledescription="slide"><img src="assets/prewedding/prewedding-02.jpg" width="960" height="1200" alt="Potret candid Nadia dan Raka tersenyum dengan cahaya flash analog" loading="lazy"></a>
+            <a class="slide" href="assets/prewedding/prewedding-03.jpg" data-caption="Calla &amp; Sepasang Cincin" data-note="Detail Pernikahan" aria-roledescription="slide"><img src="assets/prewedding/prewedding-03.jpg" width="960" height="1200" alt="Bunga calla lily putih dan sepasang cincin pernikahan" loading="lazy"></a>
+            <a class="slide" href="assets/prewedding/prewedding-04.jpg" data-caption="Sore Santai di Tangga" data-note="Blok M, Jakarta" aria-roledescription="slide"><img src="assets/prewedding/prewedding-04.jpg" width="960" height="1200" alt="Nadia dan Raka bersantai bersama di tangga beton sore hari" loading="lazy"></a>
+            <a class="slide" href="assets/prewedding/prewedding-05.jpg" data-caption="Genggaman Janji" data-note="Momen Lamaran" aria-roledescription="slide"><img src="assets/prewedding/prewedding-05.jpg" width="960" height="1200" alt="Close-up genggaman tangan Nadia dan Raka dengan cincin" loading="lazy"></a>
+            <a class="slide" href="assets/prewedding/prewedding-06.jpg" data-caption="Cahaya di Paviliun Kaca" data-note="Glass House, Kemang" aria-roledescription="slide"><img src="assets/prewedding/prewedding-06.jpg" width="960" height="1200" alt="Nadia dan Raka berdiri dekat jendela kaca tinggi diterpa cahaya sore" loading="lazy"></a>
+          </div>
+
+          <div class="slider-info">
+            <button class="slider-arrow" id="slider-prev" type="button" aria-label="Foto sebelumnya"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
+            <div class="slider-caption" aria-live="polite">
+              <span class="slider-count">FRAME <b id="slider-index">01</b> / <span id="slider-total">06</span></span>
+              <p class="slider-title" id="slider-title">Langkah di Pelataran</p>
+              <p class="slider-note eyebrow" id="slider-note">Senopati, Jakarta</p>
+            </div>
+            <button class="slider-arrow slider-arrow-next" id="slider-next" type="button" aria-label="Foto berikutnya"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
+          </div>
+          <div class="slider-thumbs" id="slider-thumbs"></div>
+          <button class="slider-autoplay" id="slider-autoplay" type="button" aria-pressed="true"><span class="btn-label">Jeda tayangan</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="gift section-pad surface-warm" id="tanda-kasih" aria-labelledby="gift-title">
+      <div class="container centered">
+        <svg class="gift-icon icon" data-reveal="zoom" aria-hidden="true"><use href="#i-gift"/></svg>
+        <p class="eyebrow section-kicker" data-reveal="up">Tanda Kasih</p>
+        <h2 id="gift-title" data-reveal="up" style="--d:80ms">Amplop <em>Digital</em></h2>
+        <p class="lead" data-reveal="up" style="--d:160ms">Doa restu dan kehadiran Anda merupakan hadiah terindah bagi kami. Namun, apabila Anda berkenan menyampaikan tanda kasih, berikut pilihan yang kami sediakan.</p>
+
+        <div class="gift-grid">
+          <div data-reveal="up" style="--d:100ms">
+            <article class="gift-card gift-card-dark">
+              <div class="gift-card-top">
+                <span class="eyebrow">Transfer Bank</span>
+                <b>BCA</b>
+              </div>
+              <span class="gift-chip" aria-hidden="true"></span>
+              <p class="gift-number">1234 5678 90</p>
+              <p class="gift-holder">a.n. Nadia Kirana Putri</p>
+              <button class="button button-amber button-small" type="button" data-copy="1234567890" data-copy-label="Nomor rekening BCA">
+                <svg class="icon btn-svg" aria-hidden="true"><use href="#i-copy"/></svg><span class="btn-label">Salin Nomor</span>
+              </button>
+            </article>
+          </div>
+          <div data-reveal="up" style="--d:180ms">
+            <article class="gift-card gift-card-cream">
+              <div class="gift-card-top">
+                <span class="eyebrow">Transfer Bank</span>
+                <b>Mandiri</b>
+              </div>
+              <p class="gift-number">0987 6543 2100</p>
+              <p class="gift-holder">a.n. Raka Pratama Wijaya</p>
+              <button class="button button-film button-small" type="button" data-copy="0987654321000" data-copy-label="Nomor rekening Mandiri">
+                <svg class="icon btn-svg" aria-hidden="true"><use href="#i-copy"/></svg><span class="btn-label">Salin Nomor</span>
+              </button>
+            </article>
+          </div>
+          <div data-reveal="up" style="--d:260ms">
+            <article class="gift-card gift-card-slip">
+              <div class="gift-card-top">
+                <span class="eyebrow">Pengiriman</span>
+                <b>Kirim Kado</b>
+              </div>
+              <p class="gift-address">Jl. Kemang Utara No. 18, Mampang Prapatan, Jakarta Selatan 12730</p>
+              <p class="gift-holder">Penerima: Nadia &amp; Raka</p>
+              <button class="button button-outline button-small" type="button" data-copy="Jl. Kemang Utara No. 18, Mampang Prapatan, Jakarta Selatan 12730" data-copy-label="Alamat">
+                <svg class="icon btn-svg" aria-hidden="true"><use href="#i-copy"/></svg><span class="btn-label">Salin Alamat</span>
+              </button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rsvp section-pad" id="rsvp" aria-labelledby="rsvp-title">
+      <div class="container rsvp-layout">
+        <div>
+          <p class="eyebrow section-kicker" data-reveal="up">Sebelum <time datetime="2027-07-17">17 Juli 2027</time></p>
+          <h2 id="rsvp-title" data-reveal="up" style="--d:80ms">RSVP <em>&amp; Doa Restu</em></h2>
+          <p class="lead" data-reveal="up" style="--d:160ms">Mohon kabari kami apakah Anda dapat hadir, dan titipkan doa hangat dalam lembaran kenangan hari bahagia kami.</p>
+
+          <div class="guestbook" data-reveal="up" style="--d:220ms">
+            <div class="guestbook-head">
+              <h3 id="guestbook-title">Ucapan &amp; Doa Tamu</h3>
+              <span class="eyebrow" id="wishes-count">0 Ucapan</span>
+            </div>
+            <p id="wishes-empty">Belum ada ucapan di perangkat ini.</p>
+            <ul id="guest-wishes" role="list" aria-labelledby="guestbook-title"></ul>
+          </div>
+        </div>
+
+        <div data-reveal="right" style="--d:120ms">
+          <form class="rsvp-form" id="rsvp-form" hidden>
+            <div class="form-head">
+              <p class="form-title">Konfirmasi Kehadiran</p>
+              <span class="film-code">'27 07 24</span>
+            </div>
+            <label for="rsvp-name">Nama tamu</label>
+            <input id="rsvp-name" name="name" autocomplete="name" maxlength="100" placeholder="Nama lengkap Anda" required>
+            <div class="form-row">
+              <fieldset>
+                <legend>Kehadiran</legend>
+                <div class="attendance-options">
+                  <label><input type="radio" name="attendance" value="yes" required> <span>Hadir</span></label>
+                  <label><input type="radio" name="attendance" value="no"> <span>Berhalangan</span></label>
+                </div>
+              </fieldset>
+              <div id="guest-count">
+                <label for="count">Jumlah tamu</label>
+                <select id="count" name="count">
+                  <option value="1">1 orang</option>
+                  <option value="2">2 orang</option>
+                </select>
+              </div>
+            </div>
+            <div class="label-row">
+              <label for="message">Ucapan dan doa (opsional)</label>
+              <span class="char-count" id="message-count" aria-hidden="true">0/500</span>
+            </div>
+            <textarea id="message" name="message" rows="4" maxlength="500" placeholder="Tuliskan doa restu untuk kedua mempelai..."></textarea>
+            <p class="form-note">Jawaban tersimpan di browser ini.</p>
+            <button class="button button-film submit-button" type="submit">
+              <span class="btn-label">Kirim Konfirmasi</span>
+              <svg class="icon submit-check" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+            <p class="form-status" id="rsvp-status" role="status"></p>
+
+            <div class="film-claim" id="film-claim" hidden>
+              <div class="claim-head">
+                <span class="film-code">KARTU TAMU · 35MM</span>
+                <span class="date-stamp-inline" id="pass-code">EXP 025</span>
+              </div>
+              <div class="claim-body">
+                <div>
+                  <small class="eyebrow">Atas Nama</small>
+                  <strong id="pass-guest">—</strong>
+                  <p id="pass-meta">Sabtu, 24 Juli 2027 · 1 Tamu</p>
+                </div>
+                <svg class="pass-qr" id="pass-qr" viewBox="0 0 21 21" aria-hidden="true"></svg>
+              </div>
+            </div>
+          </form>
+          <noscript><p>Aktifkan JavaScript untuk menyimpan RSVP dan ucapan di browser ini.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <footer class="closing centered">
+      <div class="closing-bg" aria-hidden="true">
+        <img data-parallax src="assets/closing-portra.jpg" alt="" width="1536" height="1024" loading="lazy">
+      </div>
+      <div class="closing-content">
+        <span class="film-code closing-exp">END OF ROLL · FRAME 36</span>
+        <svg class="divider icon" data-reveal="fade" aria-hidden="true"><use href="#i-divider"/></svg>
+        <p class="closing-text" data-reveal="up">Merupakan suatu kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+        <p class="eyebrow" data-reveal="up" style="--d:80ms">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+        <p class="closing-names" data-reveal="blur" style="--d:160ms"><span data-couple-name="a">Nadia</span> <em>&amp;</em> <span data-couple-name="b">Raka</span></p>
+        <p class="closing-family" data-reveal="up" style="--d:220ms">Kami yang berbahagia, keluarga besar kedua mempelai</p>
+        <p class="hashtag" id="couple-hashtag" data-reveal="up" style="--d:260ms">#NadiaRaka35mm</p>
+
+        <div class="closing-credit">
+          <p>Undangan oleh</p>
+          <a href="https://www.lembarkabar.web.id/" target="_blank" rel="noopener" aria-label="Lembar Kabar, lembarkabar.web.id">
+            <img src="assets/lembar-kabar-kredit.png" alt="Lembar Kabar" width="464" height="96" loading="lazy">
+            <span>lembarkabar.web.id</span>
+          </a>
+        </div>
+        <a class="back-link" href="#undangan">Kembali ke atas ↑</a>
+        <p class="music-credit">Musik latar: <a href="https://commons.wikimedia.org/wiki/File:Gymnopedie_No._1_(ISRC_USUAN1100787).mp3" target="_blank" rel="noopener">Gymnopédie No. 1</a> (Erik Satie) oleh Kevin MacLeod (<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>)</p>
+      </div>
+    </footer>
+  </main>
+
+  <audio id="bg-music" src="assets/gymnopedie-no-1.mp3" loop preload="none"></audio>
+
+  <div class="float-controls" id="float-controls" hidden>
+    <button class="float-btn music-btn" id="music-toggle" type="button" aria-pressed="false" aria-label="Musik latar" title="Putar / jeda musik latar">
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <svg class="icon music-play" aria-hidden="true"><use href="#i-play"/></svg>
+    </button>
+    <button class="float-btn" id="dust-toggle" type="button" aria-pressed="true" aria-label="Animasi debu cahaya" title="Animasi debu cahaya">
+      <svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>
+    </button>
+    <a class="float-btn to-top" id="to-top" href="#undangan" aria-label="Kembali ke atas" title="Kembali ke atas">
+      <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg>
+    </a>
+  </div>
+
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+  <dialog class="gallery-dialog" id="gallery-dialog" aria-labelledby="gallery-caption">
+    <div class="gallery-dialog-header">
+      <h2 id="gallery-caption">Galeri</h2>
+      <form method="dialog"><button class="button button-outline button-small" type="submit" autofocus>Tutup</button></form>
+    </div>
+    <div class="dialog-frame">
+      <img id="gallery-image" alt="">
+      <span class="date-stamp">'27 07 24</span>
+    </div>
+    <div class="gallery-controls">
+      <button class="button button-outline button-small" id="gallery-prev" type="button" aria-label="Foto sebelumnya">←</button>
+      <p id="gallery-counter" aria-live="polite"></p>
+      <button class="button button-outline button-small" id="gallery-next" type="button" aria-label="Foto berikutnya">→</button>
+    </div>
+  </dialog>
+</body>
+</html>
